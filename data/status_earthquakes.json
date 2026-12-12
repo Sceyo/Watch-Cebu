@@ -1,7 +1,6 @@
 {
-  "last_checked_at": "2026-12-11T16:59:08.194Z",
-  "last_successful_update": "2026-12-11T01:27:49.374Z",
-  "record_count": 8,
-  "status": "error",
-  "error_message": "Live scrape failed: fetch failed"
+  "last_checked_at": "2026-12-12T08:40:45.287Z",
+  "last_successful_update": "2026-12-12T08:40:45.287Z",
+  "record_count": 10,
+  "status": "ok"
 }
