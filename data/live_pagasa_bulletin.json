@@ -1,8 +1,8 @@
 {
-  "id": "70a472e13f4b588a6b282c849f629b962ee8cbcb1b9da1fff5fd46c3d43e57f1",
+  "id": "adc1520f409e8be430266452e8818a0ea9f5e6dcbe65ac1774d4d06f6e4570b9",
   "source_url": "https://bagong.pagasa.dost.gov.ph/weather",
-  "fetched_at": "2026-12-31T04:54:40.804Z",
-  "issued_at_pst": "4:00 AM, 31 December 2026",
+  "fetched_at": "2026-12-31T13:51:32.609Z",
+  "issued_at_pst": "4:00 PM, 31 December 2026",
   "cyclone_name": null,
   "has_active_cyclone": false,
   "tcws_cebu": {
