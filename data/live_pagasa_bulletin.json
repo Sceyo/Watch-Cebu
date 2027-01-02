@@ -1,8 +1,8 @@
 {
-  "id": "9dc400cd51d4b198a2b42d784d823b06fac97f17ee2added09d70fdc5c090ccd",
+  "id": "4c6de665b0c247d5b173be29eedbca65b87471c5da912e82d08e2c643803b45e",
   "source_url": "https://bagong.pagasa.dost.gov.ph/weather",
-  "fetched_at": "2027-01-02T04:45:16.402Z",
-  "issued_at_pst": "4:00 AM, 02 January 2027",
+  "fetched_at": "2027-01-02T12:58:25.265Z",
+  "issued_at_pst": "4:00 PM, 02 January 2027",
   "cyclone_name": null,
   "has_active_cyclone": false,
   "tcws_cebu": {
